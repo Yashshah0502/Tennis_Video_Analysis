@@ -1,0 +1,70 @@
+# Python
+*.py[cod]
+*$py.class
+__pycache__/
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.Python
+env/
+venv/
+vavenv/
+ENV/
+.venv
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb
+
+# Virtual environments
+pip-log.txt
+pip-delete-this-directory.txt
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Video files
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.flv
+*.wmv
+input_videos/
+output_videos/
+videos/
+
+# YOLO model files
+*.pt
+*.weights
+*.onnx
+models/
+weights/
+
+# Output and processed data
+outputs/
+results/
+logs/
+*.log
+*.csv
+*.json
+
+# Image files
+*.jpg
+*.jpeg
+*.png
+*.gif
+output_images/
+processed_images/
+
+# Temporary files
+*.tmp
+*.temp
+.cache/
